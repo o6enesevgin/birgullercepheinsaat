@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" role="img" aria-labelledby="title desc">
+<title id="title">Birgüller İnşaat</title><desc id="desc">Lacivert, kiremit ve kum renklerinde cepheyi çağrıştıran geometrik amblem ve Birgüller İnşaat yazısı.</desc>
+<g transform="translate(12 14)">
+<path d="M10 42 68 8l58 34v77H10z" fill="#19283d"/>
+<path d="M25 49 68 24l43 25v62H25z" fill="#f2efe9"/>
+<path d="M69 25 111 49v20L69 45zM69 53l42 24v20L69 73zM69 81l42 24v20L69 101z" fill="#b85b3b"/>
+<path d="M39 57h21v54H39zM68 24v98" fill="#d6c4a9"/>
+<path d="M10 42v77h116" fill="none" stroke="#19283d" stroke-width="7"/>
+</g>
+<text x="157" y="74" fill="#f2efe9" font-family="Manrope,Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="1">BİRGÜLLER</text>
+<text x="159" y="108" fill="#b6b2ac" font-family="DM Sans,Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="5">İNŞAAT</text>
+</svg>
